@@ -8,3 +8,6 @@
 [submodule "immundata"]
 	path = immundata
 	url = https://github.com/immunomind/immundata
+[submodule "immunread"]
+	path = immunread
+	url = https://github.com/immunomind/immunread
